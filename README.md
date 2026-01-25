@@ -1,4 +1,4 @@
-🎨 Modern Art Gallery
+🎨 Modern Art Gallery 
 
 Proyecto de maquetado web realizado a partir de un diseño moderno,
 con el objetivo de replicar fielmente la estética y estructura utilizando
